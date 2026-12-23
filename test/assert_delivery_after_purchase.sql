@@ -1,0 +1,1 @@
+select * from {{ ref('stg_orders') }} where delivered_at < purchased_at
